@@ -6,6 +6,39 @@
     "description": "github/roadmap Issues on GitHub",
     "items": [
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">GitHub's fine-tuned secret detection model now powers Security Review in VS Code, giving you smarter identification of leaked secrets directly in your editor—including secrets that don't follow standard patterns. This means you catch sensitive data exposure earlier and with fewer false positives as you code.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">We want developers using GitHub Copilot in VS Code to have confidence that their code review against secret leaks is catching real threats, not just patterns we've seen before. By integrating our most advanced secret detection model, we help teams reduce the risk of accidentally committing credentials, API keys, and other sensitive information to their repositories.</p>",
+            "url": "https://github.com/github/roadmap/issues/1406",
+            "title": "Secret scanning on demand for developers and agents: VS Code Chat, Copilot CLI, Copilot App, Copilot SDK, and Copilot Code Review [Public Preview]",
+            "date_modified": "2026-11-30T22:06:03.000Z",
+            "date_published": "2026-11-30T22:05:33.000Z",
+            "author": {
+                "name": "github-product-ops",
+                "url": "https://github.com/apps/github-product-ops"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">GitHub secret scanning now detects leaked Cloudflare credentials, letting you catch and respond to exposed secrets faster. With more secret patterns detected by default, you can remediate compromised credentials before they're exploited.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">By expanding secret scanning to include Cloudflare secret types, we're reducing the window of exposure for leaked credentials and helping security teams maintain a stronger security posture across their entire codebase.</p>",
+            "url": "https://github.com/github/roadmap/issues/1405",
+            "title": "Secret scanning adds a detector for Cloudflare [GA]",
+            "date_modified": "2026-11-30T22:04:33.000Z",
+            "date_published": "2026-11-30T22:04:09.000Z",
+            "author": {
+                "name": "github-product-ops",
+                "url": "https://github.com/apps/github-product-ops"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">Code coverage upload action now validates file formats and immediately reports errors in your Actions logs, so you can quickly identify and fix problems instead of discovering silently failed uploads later in your workflow.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">By validating coverage uploads upfront and providing clear error messages, we're making the code quality workflow more reliable and giving developers faster feedback to resolve issues with their coverage data submissions.</p>",
+            "url": "https://github.com/github/roadmap/issues/1404",
+            "title": "Code Quality: Validation for coverage uploads [GA]",
+            "date_modified": "2026-11-30T22:03:26.000Z",
+            "date_published": "2026-11-30T22:03:00.000Z",
+            "author": {
+                "name": "github-product-ops",
+                "url": "https://github.com/apps/github-product-ops"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">Administrators can now set a custom support URL in managed settings, giving end users a clear path to reach the right team when they have questions about enterprise policies affecting their experience. This eliminates confusion and ensures users know exactly where to direct feedback or report issues.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">By providing a direct link to support, administrators can better manage user inquiries and route questions to the appropriate team or support system, reducing friction around policy-related questions and improving the overall user experience in governance scenarios across GitHub Copilot deployments.</p>",
             "url": "https://github.com/github/roadmap/issues/1403",
             "title": "Custom support URL in managed settings [GA]",
@@ -187,39 +220,6 @@
             "title": "Repository-level bulk migration from Branch Protections to Rulesets [GA]",
             "date_modified": "2026-11-09T18:39:38.000Z",
             "date_published": "2026-11-09T18:39:13.000Z",
-            "author": {
-                "name": "github-product-ops",
-                "url": "https://github.com/apps/github-product-ops"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">The async merge API gives you a single, reliable endpoint for merging any pull request — whether it's a direct merge, merge queue, stacked PR, or unstacked PR. You no longer need to track which endpoint to call for each scenario, and merges run asynchronously so they won't time out on large or complex repositories. This makes automating pull request workflows simpler and more resilient.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">Developers and teams building on the GitHub API can merge pull requests consistently without hitting the 10-second timeout that affects the existing merge endpoints. By consolidating all merge paths into one endpoint, the API becomes easier to adopt and maintain across different repository configurations. This release moves the async merge API from public preview to general availability, making it the recommended approach for programmatic PR merges.</p>",
-            "url": "https://github.com/github/roadmap/issues/1386",
-            "title": "Async Merge API [GA]",
-            "date_modified": "2026-11-09T17:08:31.000Z",
-            "date_published": "2026-11-09T17:08:02.000Z",
-            "author": {
-                "name": "github-product-ops",
-                "url": "https://github.com/apps/github-product-ops"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">You can now get AI-powered security findings directly in the code scanning alert backlog alongside your existing CodeQL results — no Actions workflow to set up or maintain, just a single click to enable. AI scanning extends coverage to languages and vulnerability classes that rule-based analysis doesn't reach, so more of your codebase is protected from day one. Findings are deduplicated and reverified automatically, keeping your alert backlog stable, reliable, and low-noise.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">Developers across every supported language get actionable security coverage without the overhead of configuring or owning a scanning pipeline. By bringing AI-generated findings into the same familiar triage experience as CodeQL alerts, teams can act on a broader set of vulnerabilities without changing how they work. The public preview gives GitHub Advanced Security customers an early path to a more complete and trustworthy security signal across their repositories.</p>",
-            "url": "https://github.com/github/roadmap/issues/1385",
-            "title": "Code Scanning: full-repo AI scans [Public Preview]",
-            "date_modified": "2026-11-09T17:07:33.000Z",
-            "date_published": "2026-11-09T17:07:10.000Z",
-            "author": {
-                "name": "github-product-ops",
-                "url": "https://github.com/apps/github-product-ops"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">The global search bar in GitHub navigation now runs on a modern React foundation, giving logged-in users a search experience that looks and feels exactly as before — with no disruption to their workflow. This update brings the search bar into GitHub's unified UI service, enabling faster iteration and richer search capabilities in the future. Developers can continue searching GitHub the same way they always have, with a more reliable and maintainable experience under the hood.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">Migrating QuickSearch to React consolidates GitHub's global navigation into a single, modern UI framework, removing the complexity of maintaining separate UI stacks. This foundation unblocks the team's ability to build and ship navigation and search improvements more quickly going forward. The outcome is a more consistent, evolvable experience for developers who rely on GitHub's global search every day.</p>",
-            "url": "https://github.com/github/roadmap/issues/1384",
-            "title": "React-based Quick Search [GA]",
-            "date_modified": "2026-11-09T16:58:31.000Z",
-            "date_published": "2026-11-09T16:58:04.000Z",
             "author": {
                 "name": "github-product-ops",
                 "url": "https://github.com/apps/github-product-ops"
