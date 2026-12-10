@@ -6,6 +6,17 @@
     "description": "github/roadmap Issues on GitHub",
     "items": [
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">Repository saved views for Issues now support an updated list layout, giving you more control over how you view your work. You can toggle which fields appear in the list, group issues by any field that matters to your workflow, and view the hierarchy of your items, making it easier to organize and understand your project at a glance.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">By providing richer customization options for the list layout, we're empowering users to tailor their Issues view to their specific workflow needs. This complements the board view capabilities and helps teams work more efficiently with better visibility into their items organized exactly how they need.</p>",
+            "url": "https://github.com/github/roadmap/issues/1434",
+            "title": "Updated Issues list layout [Public Preview]",
+            "date_modified": "2026-12-10T22:22:32.000Z",
+            "date_published": "2026-12-10T22:22:28.000Z",
+            "author": {
+                "name": "github-product-ops",
+                "url": "https://github.com/apps/github-product-ops"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">Keep your security backlog current with weekly scheduled AI scans that run automatically on the repositories you choose. After you enable scanning, you don't need to remember to start a scan. When you merge a fix, the related alert closes as fixed at the next scheduled scan, and you can see the last scan time, trigger, and next scheduled run at a glance.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">Security managers can trust that their backlog reflects what is in the repository and quickly spot gaps in coverage. Developers no longer wait for someone to rescan after merging a fix. Teams also get predictable spend through a fixed weekly cadence on the repositories they choose.</p>",
             "url": "https://github.com/github/roadmap/issues/1433",
             "title": "Code Scanning: weekly scheduled AI Scan for repositories [Public Preview] [Public Preview]",
@@ -209,17 +220,6 @@
             "title": "Command palette: performance, accessibility, and UX improvements [GA]",
             "date_modified": "2026-12-04T19:56:34.000Z",
             "date_published": "2026-11-30T22:38:29.000Z",
-            "author": {
-                "name": "github-product-ops",
-                "url": "https://github.com/apps/github-product-ops"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">You can now pin your most important repositories directly in the GitHub dashboard sidebar, so they're always visible and just a click away. No more scrolling through repositories you rarely use—customize your dashboard to show what matters most to your work.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">We want developers to spend less time hunting for repositories and more time shipping code. By giving you control over which repositories appear in your sidebar, we're making the dashboard work for how you actually use GitHub, not forcing you to adapt to a generic list.</p>",
-            "url": "https://github.com/github/roadmap/issues/1414",
-            "title": "Pin top repositories in GitHub dashboard [GA]",
-            "date_modified": "2026-12-04T19:56:33.000Z",
-            "date_published": "2026-11-30T22:38:19.000Z",
             "author": {
                 "name": "github-product-ops",
                 "url": "https://github.com/apps/github-product-ops"
