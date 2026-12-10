@@ -6,6 +6,17 @@
     "description": "github/roadmap Issues on GitHub",
     "items": [
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">Automate weekly AI Scan scheduling for your repositories through the REST API instead of configuring each one manually. This lets you manage security scanning policies at scale using your own infrastructure as code and automation tooling, while maintaining precise control over which repositories get scheduled scans.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">Large enterprises and security-conscious organizations can now enforce AI Scan policies programmatically across their infrastructure, reducing manual configuration overhead and enabling security teams to audit and adjust scanning schedules through their existing automation workflows. This empowers teams to roll out code security tooling on their own terms, targeting a subset of repositories and integrating scanning management into their infrastructure-as-code practices.</p>",
+            "url": "https://github.com/github/roadmap/issues/1432",
+            "title": "Code Scanning: REST API to manage weekly scheduled AI Scan for repositories [Public Preview]",
+            "date_modified": "2026-12-10T16:52:31.000Z",
+            "date_published": "2026-12-10T16:52:25.000Z",
+            "author": {
+                "name": "github-product-ops",
+                "url": "https://github.com/apps/github-product-ops"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">GitHub Firewall gives enterprise admins one place to control which open source packages GitHub Actions workflows can install and which sites and services they can connect to.</p>\n<ul dir=\"auto\">\n<li>Package Firewall checks packages at download time and blocks versions that don’t meet your policy, such as versions with known malware or vulnerabilities.</li>\n<li>Network firewall limits outbound connections to destinations you approve, such as your artifact registry or deployment service.</li>\n</ul>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">Once enabled, GitHub enforces these policies on GitHub-hosted runners without changes to individual workflows. If a malicious dependency still makes it into a build, limiting where the workflow can connect helps prevent it from sending code or secrets to an attacker.</p>",
             "url": "https://github.com/github/roadmap/issues/1431",
             "title": "GitHub Firewall [Public Preview]",
@@ -209,17 +220,6 @@
             "title": "Pull request Overview page improvements [Public Preview]",
             "date_modified": "2026-12-04T19:56:32.000Z",
             "date_published": "2026-11-30T22:34:32.000Z",
-            "author": {
-                "name": "github-product-ops",
-                "url": "https://github.com/apps/github-product-ops"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">GitHub now provides an API to enable or disable agentic autofix on a repository, giving you programmatic control over which projects can access this AI-powered feature. This lets you manage access at scale across your organization without manual configuration in the UI.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">By offering an API for agentic autofix enablement, we're making it easier for enterprise customers to integrate feature access control into their existing workflows and governance processes. This empowers teams to standardize how they roll out and manage advanced security capabilities across their codebase.</p>",
-            "url": "https://github.com/github/roadmap/issues/1412",
-            "title": "Agentic autofix repo enablement API [GA]",
-            "date_modified": "2026-12-04T19:56:31.000Z",
-            "date_published": "2026-11-30T22:24:06.000Z",
             "author": {
                 "name": "github-product-ops",
                 "url": "https://github.com/apps/github-product-ops"
