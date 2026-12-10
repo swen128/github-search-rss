@@ -6,6 +6,17 @@
     "description": "github/roadmap Issues on GitHub",
     "items": [
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">Keep your security backlog current with weekly scheduled AI scans that run automatically on the repositories you choose. After you enable scanning, you don't need to remember to start a scan. When you merge a fix, the related alert closes as fixed at the next scheduled scan, and you can see the last scan time, trigger, and next scheduled run at a glance.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">Security managers can trust that their backlog reflects what is in the repository and quickly spot gaps in coverage. Developers no longer wait for someone to rescan after merging a fix. Teams also get predictable spend through a fixed weekly cadence on the repositories they choose.</p>",
+            "url": "https://github.com/github/roadmap/issues/1433",
+            "title": "Code Scanning: weekly scheduled AI Scan for repositories [Public Preview] [Public Preview]",
+            "date_modified": "2026-12-10T17:48:53.000Z",
+            "date_published": "2026-12-10T17:48:47.000Z",
+            "author": {
+                "name": "github-product-ops",
+                "url": "https://github.com/apps/github-product-ops"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">Automate weekly AI Scan scheduling for your repositories through the REST API instead of configuring each one manually. This lets you manage security scanning policies at scale using your own infrastructure as code and automation tooling, while maintaining precise control over which repositories get scheduled scans.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">Large enterprises and security-conscious organizations can now enforce AI Scan policies programmatically across their infrastructure, reducing manual configuration overhead and enabling security teams to audit and adjust scanning schedules through their existing automation workflows. This empowers teams to roll out code security tooling on their own terms, targeting a subset of repositories and integrating scanning management into their infrastructure-as-code practices.</p>",
             "url": "https://github.com/github/roadmap/issues/1432",
             "title": "Code Scanning: REST API to manage weekly scheduled AI Scan for repositories [Public Preview]",
@@ -209,17 +220,6 @@
             "title": "Pin top repositories in GitHub dashboard [GA]",
             "date_modified": "2026-12-04T19:56:33.000Z",
             "date_published": "2026-11-30T22:38:19.000Z",
-            "author": {
-                "name": "github-product-ops",
-                "url": "https://github.com/apps/github-product-ops"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/in/3679446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><h3 dir=\"auto\">Value Prop</h3>\n<p dir=\"auto\">Get a clearer view of your pull request's merge status and what needs to happen next, with smoother navigation through reviews and comments. The redesigned Overview page organizes key activities and sidebar actions to help you move code forward faster.</p>\n<h3 dir=\"auto\">Expected Outcome</h3>\n<p dir=\"auto\">We're improving how developers understand pull request readiness at a glance, reducing friction in the code review process. By surfacing merge status, review status, and activity details more clearly, teams can resolve blockers faster and ship with confidence.</p>",
-            "url": "https://github.com/github/roadmap/issues/1413",
-            "title": "Pull request Overview page improvements [Public Preview]",
-            "date_modified": "2026-12-04T19:56:32.000Z",
-            "date_published": "2026-11-30T22:34:32.000Z",
             "author": {
                 "name": "github-product-ops",
                 "url": "https://github.com/apps/github-product-ops"
