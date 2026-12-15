@@ -20,7 +20,7 @@
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/439929?u=88483145a53c3d594ab68146c1a8bdecc3bcd1d3&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><p dir=\"auto\">Vendor <a href=\"https://github.com/nodejs/logger\">https://github.com/nodejs/logger</a> and expose as <code class=\"notranslate\">node:logger</code>.</p>\n<p dir=\"auto\">Adds fast structured logging support. At the collab summit it was discussed that the actual implementation should be outside of core with the module handled as a vendored dependency. This finishes that up.</p>",
             "url": "https://github.com/nodejs/node/pull/68194",
             "title": "deps: add logger module",
-            "date_modified": "2026-12-15T02:05:46.000Z",
+            "date_modified": "2026-12-15T02:42:30.000Z",
             "date_published": "2026-12-11T18:28:41.000Z",
             "author": {
                 "name": "jasnell",
